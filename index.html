@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>yota</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="login-box" id="loginBox">
+  <h4>𝒀𝒐𝒕𝒂 | يـــوتـــاَ</h4>
+  <h1>ADMIN LOGIN</h1>
+
+  <input type="password" id="password" placeholder="•••••••">
+  <button onclick="login()">UNLOCK</button>
+
+  <p class="error" id="error">Wrong password</p>
+</div>
+
+
+<div class="panel" id="panel">
+  <div class="panel-header">
+    <h2>ADMIN PANEL</h2>
+    <span class="close">ESC to close</span>
+  </div>
+
+  <div class="grid">
+    <div class="box"><small>OS</small><b id="os"></b></div>
+    <div class="box"><small>Browser</small><b id="br"></b></div>
+    <div class="box"><small>Language</small><b id="lg"></b></div>
+    <div class="box"><small>Screen</small><b id="sc"></b></div>
+    <div class="box"><small>Timezone</small><b id="tz"></b></div>
+    <div class="box"><small>Online</small><b>Yes</b></div>
+  </div>
+
+  <div class="logs">
+    <h4>LOGS</h4>
+    <div id="logBox"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
